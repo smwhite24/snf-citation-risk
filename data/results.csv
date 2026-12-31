@@ -1,0 +1,9 @@
+Result,Value
+Surveys used to train,575.0
+Surveys used to test,323.0
+Test surveys with harm,25.0
+Test surveys with harm (%),7.7
+Harm surveys in the model's top 12,1.0
+Average found by 12 random picks,0.9
+Random tries that did as well or better (%),64.4
+"AUC (0.5 is a coin flip, 1.0 is perfect)",0.54
